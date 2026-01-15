@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Playfair+Display:wght@700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-coffee-50: #F5F1EB;
+    --color-coffee-100: #EBE0D6;
+    --color-coffee-200: #D7CCC8;
+    --color-coffee-300: #BCAAA4;
+    --color-coffee-400: #A1887F;
+    --color-coffee-500: #8D6E63;
+    --color-coffee-600: #6D4C41;
+    --color-coffee-700: #5D4037;
+    --color-coffee-800: #4E342E;
+    --color-coffee-900: #3E2723;
+
+    --color-gold-500: #C5A065;
+
+    --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+@layer base {
+    body {
+        @apply font-sans bg-coffee-50 text-coffee-900 antialiased selection:bg-gold-500 selection:text-coffee-900;
+    }
+}
+
+@layer components {
+    .invisible-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .invisible-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}

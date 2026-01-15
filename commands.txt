@@ -1,0 +1,38 @@
+# Smart Beverage Serving System - Commands List
+
+### 1. Initial Setup (Run Once)
+------------------------------
+# Install Backend Dependencies
+cd server && npm install
+
+# Install Frontend Dependencies
+cd frontend && npm install
+
+# Setup AI Service (Python)
+cd ai-recommendation-service
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+
+### 2. Database Seeding
+------------------------------
+cd server && npm run seed
+
+
+### 3. Running Services (Open 3 Terminals)
+------------------------------
+# Terminal 1: Node.js Backend
+cd server && npm run dev
+
+# Terminal 2: Python AI Service
+cd ai-recommendation-service && source venv/bin/activate && python main.py
+
+# Terminal 3: React Frontend
+cd frontend && npm run dev
+
+
+### 4. All-in-One Script (Recommended)
+------------------------------
+# We have created a script that does all of the above:
+./run_all.sh
